@@ -11,6 +11,7 @@ Checks: >
   readability-redundant-*,
   -readability-redundant-casting,
   -readability-redundant-member-init,
+  -readability-redundant-nested-if,
   clang-analyzer-*,
 
 WarningsAsErrors:   '*'
